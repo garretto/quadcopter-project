@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) & !(IE 7) & !(IE 8)]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Project 1 | Mechatronics Project Site</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="/quadcopter-project/wp-content/themes/twentyeleven/style.css" />
+<link rel="pingback" href="/quadcopter-project/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="/quadcopter-project/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel='dns-prefetch' href='//s0.wp.com' />
+<link rel='dns-prefetch' href='//s.gravatar.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Feed" href="/quadcopter-project/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Comments Feed" href="/quadcopter-project/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Project 1 Comments Feed" href="/quadcopter-project/project-1/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/svg\/","svgExt":".svg","source":{"concatemoji":"\/quadcopter-project\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.8.2"}};
+			!function(a,b,c){function d(a){var b,c,d,e,f=String.fromCharCode;if(!k||!k.fillText)return!1;switch(k.clearRect(0,0,j.width,j.height),k.textBaseline="top",k.font="600 32px Arial",a){case"flag":return k.fillText(f(55356,56826,55356,56819),0,0),b=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,56826,8203,55356,56819),0,0),c=j.toDataURL(),b!==c&&(k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447),0,0),b=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447),0,0),c=j.toDataURL(),b!==c);case"emoji4":return k.fillText(f(55358,56794,8205,9794,65039),0,0),d=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55358,56794,8203,9794,65039),0,0),e=j.toDataURL(),d!==e}return!1}function e(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var f,g,h,i,j=b.createElement("canvas"),k=j.getContext&&j.getContext("2d");for(i=Array("flag","emoji4"),c.supports={everything:!0,everythingExceptFlag:!0},h=0;h<i.length;h++)c.supports[i[h]]=d(i[h]),c.supports.everything=c.supports.everything&&c.supports[i[h]],"flag"!==i[h]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[i[h]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(g=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",g,!1),a.addEventListener("load",g,!1)):(a.attachEvent("onload",g),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),f=c.source||{},f.concatemoji?e(f.concatemoji):f.wpemoji&&f.twemoji&&(e(f.twemoji),e(f.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel='stylesheet' id='fancybox-css'  href='/quadcopter-project/wp-content/plugins/easy-fancybox/fancybox/jquery.fancybox-1.3.7.min.css?ver=1.5.7' type='text/css' media='screen' />
+<link rel='stylesheet' id='jetpack_css-css'  href='/quadcopter-project/wp-content/plugins/jetpack/css/jetpack.css?ver=3.9.7' type='text/css' media='all' />
+<!-- This site uses the Google Analytics by Yoast plugin v5.4.6 - Universal enabled - https://yoast.com/wordpress/plugins/google-analytics/ -->
+<script type="text/javascript">
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','//www.google-analytics.com/analytics.js','__gaTracker');
+
+	__gaTracker('create', 'UA-28621799-2', 'auto');
+	__gaTracker('set', 'forceSSL', true);
+	__gaTracker('require', 'displayfeatures');
+	__gaTracker('send','pageview');
+
+</script>
+<!-- / Google Analytics by Yoast -->
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<link rel='https://api.w.org/' href='/quadcopter-project/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="/quadcopter-project/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="/quadcopter-project/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.8.2" />
+<link rel="canonical" href="/quadcopter-project/project-1/" />
+<link rel='shortlink' href='http://wp.me/P2a9yP-c' />
+<link rel="alternate" type="application/json+oembed" href="/quadcopter-project/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2Fproject-1%2F" />
+<link rel="alternate" type="text/xml+oembed" href="/quadcopter-project/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2Fproject-1%2F&#038;format=xml" />
+<link rel="stylesheet" type="text/css" href="/quadcopter-project/wp-content/plugins/wp-code-highlight/css/wp-code-highlight.css" media="screen" />
+
+<!-- Jetpack Open Graph Tags -->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Project 1" />
+<meta property="og:url" content="/quadcopter-project/project-1/" />
+<meta property="og:description" content="Introduction The purpose of Project 1 was to familiarize the team with the many software and hardware components available in the lab and the ways in which they interface with the Arduino platform.…" />
+<meta property="article:published_time" content="2012-01-25T07:14:53+00:00" />
+<meta property="article:modified_time" content="2016-01-19T07:44:40+00:00" />
+<meta property="og:site_name" content="Mechatronics Project Site" />
+<meta property="og:image" content="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+
+<!-- Easy FancyBox 1.5.7 using FancyBox 1.3.7 - RavanH (http://status301.net/wordpress-plugins/easy-fancybox/) -->
+<script type="text/javascript">
+/* <![CDATA[ */
+var fb_timeout = null;
+var fb_opts = { 'overlayShow' : true, 'hideOnOverlayClick' : true, 'showCloseButton' : true, 'centerOnScroll' : true, 'enableEscapeButton' : true, 'autoScale' : true };
+var easy_fancybox_handler = function(){
+	/* IMG */
+	var fb_IMG_select = 'a[href*=".jpg"]:not(.nofancybox,.pin-it-button), area[href*=".jpg"]:not(.nofancybox), a[href*=".jpeg"]:not(.nofancybox,.pin-it-button), area[href*=".jpeg"]:not(.nofancybox), a[href*=".png"]:not(.nofancybox,.pin-it-button), area[href*=".png"]:not(.nofancybox)';
+	jQuery(fb_IMG_select).addClass('fancybox image');
+	var fb_IMG_sections = jQuery('div.gallery ');
+	fb_IMG_sections.each(function() { jQuery(this).find(fb_IMG_select).attr('rel', 'gallery-' + fb_IMG_sections.index(this)); });
+	jQuery('a.fancybox, area.fancybox, li.fancybox a:not(li.nofancybox a)').fancybox( jQuery.extend({}, fb_opts, { 'transitionIn' : 'elastic', 'easingIn' : 'easeOutBack', 'transitionOut' : 'elastic', 'easingOut' : 'easeInBack', 'opacity' : false, 'hideOnContentClick' : false, 'titleShow' : true, 'titlePosition' : 'over', 'titleFromAlt' : true, 'showNavArrows' : true, 'enableKeyboardNav' : true, 'cyclic' : false }) );
+	/* Auto-click */ 
+	jQuery('#fancybox-auto').trigger('click');
+}
+/* ]]> */
+</script>
+</head>
+
+<body class="page-template page-template-sidebar-page page-template-sidebar-page-php page page-id-12 page-parent single-author two-column right-sidebar">
+<div id="page" class="hfeed">
+	<header id="branding" role="banner">
+			<hgroup>
+				<h1 id="site-title"><span><a href="/quadcopter-project/" rel="home">Mechatronics Project Site</a></span></h1>
+				<h2 id="site-description">Group Project Site for SEng466 at the University of Victoria</h2>
+			</hgroup>
+
+						<a href="/quadcopter-project/">
+									<img src="/quadcopter-project/wp-content/uploads/2012/04/cropped-render-1.jpg" width="1000" height="288" alt="Mechatronics Project Site" />
+							</a>
+			
+								<form method="get" id="searchform" action="/quadcopter-project/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+			
+			<nav id="access" role="navigation">
+				<h3 class="assistive-text">Main menu</h3>
+								<div class="skip-link"><a class="assistive-text" href="#content">Skip to primary content</a></div>
+												<div class="menu"><ul>
+<li ><a href="/quadcopter-project/">Home</a></li><li class="page_item page-item-12 page_item_has_children current_page_item"><a href="/quadcopter-project/project-1/">Project 1</a>
+<ul class='children'>
+	<li class="page_item page-item-14"><a href="/quadcopter-project/project-1/setting-up-the-arduino-eclipse-environment-on-mac-os-x-lion/">Arduino Eclipse Development Environment for Mac OS X</a></li>
+	<li class="page_item page-item-112"><a href="/quadcopter-project/project-1/component-based-design-and-process/">Component Oriented Design Process</a></li>
+	<li class="page_item page-item-113"><a href="/quadcopter-project/project-1/control-flow-in-the-hover-station/">Control flow in the Hover Station</a></li>
+	<li class="page_item page-item-91"><a href="/quadcopter-project/project-1/dc-motors/">DC Motors</a></li>
+	<li class="page_item page-item-137"><a href="/quadcopter-project/project-1/source-code/">Full Source Code</a></li>
+	<li class="page_item page-item-164"><a href="/quadcopter-project/project-1/logitech-game-pad/">Logitech Game Pad</a></li>
+	<li class="page_item page-item-37"><a href="/quadcopter-project/project-1/mechanical-design/">Mechanical Design</a></li>
+	<li class="page_item page-item-202"><a href="/quadcopter-project/project-1/project-video/">Project Video</a></li>
+	<li class="page_item page-item-83"><a href="/quadcopter-project/project-1/srf04-sonar/">SRF04 Sonar</a></li>
+	<li class="page_item page-item-78"><a href="/quadcopter-project/project-1/wireless-radio/">Wireless Radio</a></li>
+	<li class="page_item page-item-101"><a href="/quadcopter-project/project-1/working-with-the-brushless-dc-motor/">Working with the Brushless DC Motor</a></li>
+</ul>
+</li>
+<li class="page_item page-item-271 page_item_has_children"><a href="/quadcopter-project/project-2/">Project 2</a>
+<ul class='children'>
+	<li class="page_item page-item-301"><a href="/quadcopter-project/project-2/9-degrees-of-freedom-sensor/">9 Degrees of Freedom Sensor</a></li>
+	<li class="page_item page-item-275"><a href="/quadcopter-project/project-2/esc-calibration-programming/">ESC Calibration &#038; Programming</a></li>
+	<li class="page_item page-item-295 page_item_has_children"><a href="/quadcopter-project/project-2/mechanical-design/">Mechanical Design</a>
+	<ul class='children'>
+		<li class="page_item page-item-346"><a href="/quadcopter-project/project-2/mechanical-design/cad-model-and-simulations/">CAD Models and Simulations</a></li>
+		<li class="page_item page-item-357"><a href="/quadcopter-project/project-2/mechanical-design/manufacting-the-parts/">Manufacturing the Parts</a></li>
+		<li class="page_item page-item-361"><a href="/quadcopter-project/project-2/mechanical-design/assembly/">Assembly</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-506"><a href="/quadcopter-project/project-2/project-2-demonstration-video/">Project 2 Demonstration Video</a></li>
+	<li class="page_item page-item-499"><a href="/quadcopter-project/project-2/testing-hover-capability/">Testing Hover Capability</a></li>
+</ul>
+</li>
+<li class="page_item page-item-461 page_item_has_children"><a href="/quadcopter-project/project-3/">Project 3</a>
+<ul class='children'>
+	<li class="page_item page-item-539"><a href="/quadcopter-project/project-3/project-3-demonstration-videos/">Demonstration Videos</a></li>
+	<li class="page_item page-item-677"><a href="/quadcopter-project/project-3/motor-orientation/">Motor Orientations</a></li>
+	<li class="page_item page-item-572"><a href="/quadcopter-project/project-3/pid-tuning-flight-testing/">PID Tuning &#038; Flight Testing</a></li>
+	<li class="page_item page-item-569"><a href="/quadcopter-project/project-3/possible-improvements/">Possible Improvements</a></li>
+	<li class="page_item page-item-561 page_item_has_children"><a href="/quadcopter-project/project-3/quadcopter-software/">Quadcopter Software</a>
+	<ul class='children'>
+		<li class="page_item page-item-563"><a href="/quadcopter-project/project-3/quadcopter-software/motor-control/">Motor Speed Control Hook</a></li>
+		<li class="page_item page-item-582"><a href="/quadcopter-project/project-3/quadcopter-software/gamepad-control/">Remote Station &#038; Gamepad Control</a></li>
+		<li class="page_item page-item-698"><a href="/quadcopter-project/project-3/quadcopter-software/setup-video-demonstration/">Setup Video Demonstration</a></li>
+		<li class="page_item page-item-580"><a href="/quadcopter-project/project-3/quadcopter-software/wireless-radio/">Wireless Radio Hook</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-547"><a href="/quadcopter-project/project-3/troubleshooting/">Troubleshooting</a></li>
+	<li class="page_item page-item-379"><a href="/quadcopter-project/project-3/wiring-schematic/">Wiring Schematic</a></li>
+</ul>
+</li>
+</ul></div>
+			</nav><!-- #access -->
+	</header><!-- #branding -->
+
+
+	<div id="main">
+
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					
+<article id="post-12" class="post-12 page type-page status-publish hentry">
+	<header class="entry-header">
+		<h1 class="entry-title">Project 1</h1>
+	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<h2>Introduction</h2>
+<p>The purpose of Project 1 was to familiarize the team with the many software and hardware components available in the lab and the ways in which they interface with the Arduino platform.  In order to achieve this, the team needed to build an apparatus able to hover a styrofoam ball at a specified height set wirelessly from a base station using a game pad.  To float the ball, a combination of motors and sensors attached to Arduino microcontrollers was to be used, along with a funnel type structure to direct air flow.  This website will detail the materials and design of the ball hovering apparatus, as well as the methods employed to achieve the final result.</p>
+<div id="attachment_71" style="width: 594px" class="wp-caption alignnone"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427.jpg"><img class="size-large wp-image-71" title="Ball Floating Apparatus" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg" alt="" width="584" height="431" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0427-300x221.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0427-405x300.jpg 405w" sizes="(max-width: 584px) 100vw, 584px" /></a><p class="wp-caption-text">Complete assembly of the entire apparatus</p></div>
+<h2>Electronic Materials</h2>
+<h3>Base Station</h3>
+<ul>
+<li><a href="http://arduino.cc/en/Main/arduinoBoardUno" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://arduino.cc/en/Main/arduinoBoardUno', 'Arduino Uno Micro Controller');">Arduino Uno Micro Controller</a></li>
+<li><a href="http://www.sparkfun.com/products/705" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://www.sparkfun.com/products/705', 'nRF24l01 Wireless Radio');">nRF24l01 Wireless Radio</a></li>
+<li><a href="http://www.newegg.com/Product/Product.aspx?Item=N82E16826127204" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://www.newegg.com/Product/Product.aspx?Item=N82E16826127204', 'Logitech Dual Action Gamepad');">Logitech Dual Action Gamepad</a> (PS2 Style)</li>
+<li>LED indicator light</li>
+<li>laptop computer</li>
+</ul>
+<h3>Hover Station</h3>
+<ul>
+<li><a href="http://www.seeedstudio.com/depot/seeeduino-mega-p-717.html" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://www.seeedstudio.com/depot/seeeduino-mega-p-717.html', 'Seeduino AT Mega 1280 Microcontroller');">Seeduino AT Mega 1280 Microcontroller</a></li>
+<li><a href="http://www.sparkfun.com/products/705" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://www.sparkfun.com/products/705', 'nRF24l01 Wireless Radio');">nRF24l01 Wireless Radio</a></li>
+<li><a href="/quadcopter-project/wp-content/uploads/2012/01/SRF04-Technical-Documentation.pdf" onclick="__gaTracker('send', 'event', 'download', '/quadcopter-project/wp-content/uploads/2012/01/SRF04-Technical-Documentation.pdf');">SRF04 Sonar Sensor</a></li>
+<li><a href="http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=5358" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=5358', 'Brushless DC Motor');">Brushless DC Motor</a></li>
+<li><a href="http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=4318" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=4318', 'Turnigy Plush 6A Speed Controller');">Turnigy Plush 6A Speed Controller</a></li>
+<li>two 12 volt NiMH Batteries (1 for motor, 1 for board + sensors)</li>
+<li>LED indicator light</li>
+</ul>
+<h2>Non-electronic Materials</h2>
+<ul>
+<li>2 bread boards</li>
+<li>cardboard tube</li>
+<li>cardboard ruler</li>
+<li>construction paper</li>
+<li>styrofoam</li>
+<li>electrical tape</li>
+<li>fiberglass mesh</li>
+<li>aluminum motor mount</li>
+<li>hot glue</li>
+<li>parts made from a 3D printer (Sonar mount, ruler mount)</li>
+<li>1 styrofoam ball</li>
+</ul>
+<h2>Overview</h2>
+<p>To solve the ball hovering problem, two components were built: a base station and a hover station.</p>
+<h3>BASE STATION</h3>
+<p>The base station was designed to take input from a Logitech gamepad and transmit the inputs wirelessly to the hover (receive) station.  In order to read inputs from the gamepad, a laptop computer with two USB ports was required to interface with Uno board and gamepad.  Using a custom Python script, the laptop read inputs from the gamepad and communicated the button presses to the Uno via a serial over USB connection.  By constantly polling the serial connection for data, the Uno received and converted button presses into a string, and transmitted the string wireless to the hover station.</p>
+<h3>Hover Station</h3>
+<p>The hover station was built to control motors and sensors able to float a styrofoam ball and regulate its height.  Furthermore, the station could receive wireless commands dictating the desired height of the ball.  After connecting two 12 volt batteries and turning the Seeeduino  controller on, the hover station slowly increased the speed of the motor inside the funnel.  The microcontroller continued to increase the motor speed until the ball reached a height of 8 inches, as read by the sonor sensor, and stabilized the ball.  Upon reaching this desired height, the station was programmed to poll the wireless radio for any commands from the base station.  The program could receive two commands: move the ball up or down by 1 inch.  The ball&#8217;s height ranged between 0 and 15 inches, which was enforced by software.  However, during testing the ball could reach a height of 19 inches but was very unstable.</p>
+			</div><!-- .entry-content -->
+	<footer class="entry-meta">
+			</footer><!-- .entry-meta -->
+</article><!-- #post-12 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			3 thoughts on &ldquo;<span>Project 1</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="post pingback">
+		<p>Pingback: <a href='/quadcopter-project/2012/05/07/welcome-thingiverse-visitors/' rel='external nofollow' class='url'>Welcome Thingiverse Visitors! | Mechatronics Project Site</a></p>
+	</li><!-- #comment-## -->
+	<li class="comment even thread-even depth-1" id="li-comment-16838">
+		<article id="comment-16838" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=68&#038;d=mm&#038;r=g' srcset='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=136&amp;d=mm&amp;r=g 2x' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">NIRANJAN SWAIN</span> on <a href="/quadcopter-project/project-1/#comment-16838"><time datetime="2013-02-28T20:28:50+00:00">February 28, 2013 at 8:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>is it possible to know how to prepair a motor boat by using dc motor from this side&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230; &amp;if yes then how &#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;&#8230;..</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li><!-- #comment-## -->
+	<li class="post pingback">
+		<p>Pingback: <a href='http://www.brandiwc.com/brand-6-copy-0.html' rel='external nofollow' class='url'>ルイヴィトン 財布真心込めて最高 レベルのスーパーコピールイヴィトン偽物ブランド品をお届けしています。安全税関対策+ 素早い配送+随時の在庫補給+丁寧な対応+スーパーコピー販売業</a></p>
+	</li><!-- #comment-## -->
+		</ol>
+
+		
+				<p class="nocomments">Comments are closed.</p>
+		
+	
+	
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="nav_menu-5" class="widget widget_nav_menu"><h3 class="widget-title">Project 3 &#8211; Copter Software &#038; Testing</h3><div class="menu-project-3-container"><ul id="menu-project-3" class="menu"><li id="menu-item-464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-464"><a href="/quadcopter-project/project-3/">Introduction &#038; Overview</a></li>
+<li id="menu-item-686" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-686"><a href="/quadcopter-project/project-3/motor-orientation/">Motor Orientations</a></li>
+<li id="menu-item-576" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-576"><a href="/quadcopter-project/project-3/quadcopter-software/">Quadcopter Software</a>
+<ul  class="sub-menu">
+	<li id="menu-item-577" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-577"><a href="/quadcopter-project/project-3/quadcopter-software/motor-control/">Motor Speed Control Hook</a></li>
+	<li id="menu-item-634" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-634"><a href="/quadcopter-project/project-3/quadcopter-software/wireless-radio/">Wireless Radio Hook</a></li>
+	<li id="menu-item-669" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-669"><a href="/quadcopter-project/project-3/quadcopter-software/gamepad-control/">Remote Station &#038; Gamepad Control</a></li>
+	<li id="menu-item-701" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-701"><a href="/quadcopter-project/project-3/quadcopter-software/setup-video-demonstration/">Software Setup Videos</a></li>
+	<li id="menu-item-556" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-556"><a href="https://github.com/2012SEng466/copter" onclick="__gaTracker('send', 'event', 'outbound-widget', 'https://github.com/2012SEng466/copter', 'Copter Source Code');">Copter Source Code</a></li>
+</ul>
+</li>
+<li id="menu-item-574" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-574"><a href="/quadcopter-project/project-3/pid-tuning-flight-testing/">PID Tuning &#038; Flight Testing</a></li>
+<li id="menu-item-555" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-555"><a href="/quadcopter-project/project-3/troubleshooting/">Troubleshooting</a></li>
+<li id="menu-item-512" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-512"><a href="/quadcopter-project/project-3/wiring-schematic/">Wiring Schematic</a></li>
+<li id="menu-item-575" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-575"><a href="/quadcopter-project/project-3/possible-improvements/">Possible Improvements</a></li>
+<li id="menu-item-554" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-554"><a href="/quadcopter-project/project-3/project-3-demonstration-videos/">Flight Videos</a></li>
+</ul></div></aside><aside id="nav_menu-4" class="widget widget_nav_menu"><h3 class="widget-title">Project 2 &#8211; Copter Mechanics &#038; Electronics</h3><div class="menu-project-2-container"><ul id="menu-project-2" class="menu"><li id="menu-item-289" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-289"><a href="/quadcopter-project/project-2/">Introduction &#038; Overview</a></li>
+<li id="menu-item-290" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-290"><a href="/quadcopter-project/project-2/esc-calibration-programming/">ESC Calibration &#038; Programming</a></li>
+<li id="menu-item-511" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="/quadcopter-project/project-2/9-degrees-of-freedom-sensor/">9 Degrees of Freedom Sensor</a></li>
+<li id="menu-item-367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-367"><a href="/quadcopter-project/project-2/mechanical-design/">Mechanical Design</a>
+<ul  class="sub-menu">
+	<li id="menu-item-370" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-370"><a href="/quadcopter-project/project-2/mechanical-design/cad-model-and-simulations/">CAD Models and Simulations</a></li>
+	<li id="menu-item-369" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-369"><a href="/quadcopter-project/project-2/mechanical-design/manufacting-the-parts/">Manufacturing the Parts</a></li>
+	<li id="menu-item-368" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-368"><a href="/quadcopter-project/project-2/mechanical-design/assembly/">Assembly</a></li>
+</ul>
+</li>
+<li id="menu-item-510" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-510"><a href="/quadcopter-project/project-2/testing-hover-capability/">Testing Hover Capability</a></li>
+<li id="menu-item-509" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-509"><a href="/quadcopter-project/project-2/project-2-demonstration-video/">Project 2 Demonstration Video</a></li>
+</ul></div></aside><aside id="nav_menu-3" class="widget widget_nav_menu"><h3 class="widget-title">Project 1</h3><div class="menu-project-1-container"><ul id="menu-project-1" class="menu"><li id="menu-item-238" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-12 current_page_item menu-item-238"><a href="/quadcopter-project/project-1/">Introduction &#038; Overview</a></li>
+<li id="menu-item-237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-237"><a href="/quadcopter-project/project-1/setting-up-the-arduino-eclipse-environment-on-mac-os-x-lion/">Development Environment</a></li>
+<li id="menu-item-228" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-228"><a href="/quadcopter-project/project-1/component-based-design-and-process/">Component Oriented Design Process</a></li>
+<li id="menu-item-236" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-236"><a href="/quadcopter-project/project-1/mechanical-design/">Mechanical Design</a></li>
+<li id="menu-item-230" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-230"><a href="/quadcopter-project/project-1/dc-motors/">DC Motors</a>
+<ul  class="sub-menu">
+	<li id="menu-item-232" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-232"><a href="/quadcopter-project/project-1/working-with-the-brushless-dc-motor/">Programming the Motor</a></li>
+</ul>
+</li>
+<li id="menu-item-231" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-231"><a href="/quadcopter-project/project-1/srf04-sonar/">SRF04 Sonar</a></li>
+<li id="menu-item-229" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-229"><a href="/quadcopter-project/project-1/control-flow-in-the-hover-station/">Hover Station Control Flow</a></li>
+<li id="menu-item-233" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-233"><a href="/quadcopter-project/project-1/wireless-radio/">Wireless Radios</a></li>
+<li id="menu-item-234" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-234"><a href="/quadcopter-project/project-1/logitech-game-pad/">Logitech Game Pad</a></li>
+<li id="menu-item-235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-235"><a href="/quadcopter-project/project-1/source-code/">Full Source Code</a></li>
+<li id="menu-item-242" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-242"><a href="/quadcopter-project/project-1/project-video/">Project Video</a></li>
+</ul></div></aside>		</div><!-- #secondary .widget-area -->
+	<!--WP Code Highlight_start-->
+	<script type="text/javascript">
+		window.onload = function(){prettyPrint();};
+	</script>
+	<script type="text/javascript" src="/quadcopter-project/wp-content/plugins/wp-code-highlight/js/wp-code-highlight.js"></script>
+	<!--WP Code Highlight_end-->
+
+	</div><!-- #main -->
+
+	<footer id="colophon" role="contentinfo">
+
+			
+
+			<div id="site-generator">
+								<a href="https://wordpress.org/" title="Semantic Personal Publishing Platform">Proudly powered by WordPress</a>
+			</div>
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+	<div style="display:none">
+	<div class="grofile-hash-map-3b012e5e7c1e789df9d11fd2d37122c4">
+	</div>
+	</div>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/comment-reply.min.js?ver=4.8.2'></script>
+<script type='text/javascript' src='http://s0.wp.com/wp-content/js/devicepx-jetpack.js?ver=201739'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WPGroHo = {"my_hash":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/jetpack/modules/wpgroho.js?ver=4.8.2'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/wp-embed.min.js?ver=4.8.2'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/fancybox/jquery.fancybox-1.3.7.min.js?ver=1.5.7'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/jquery.easing.pack.js?ver=1.3'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/jquery.mousewheel.min.js?ver=3.1.12'></script>
+<script type='text/javascript' src='http://stats.wp.com/e-201739.js' async defer></script>
+<script type='text/javascript'>
+	_stq = window._stq || [];
+	_stq.push([ 'view', {v:'ext',j:'1:3.9.7',blog:'31972707',post:'12',tz:'-7',srv:'robots.dacloughb.com'} ]);
+	_stq.push([ 'clickTrackerInit', '31972707', '12' ]);
+</script>
+
+<script type="text/javascript">
+jQuery(document).on('ready post-load', easy_fancybox_handler );
+</script>
+
+</body>
+</html>

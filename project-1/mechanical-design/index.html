@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) & !(IE 7) & !(IE 8)]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Mechanical Design | Mechatronics Project Site</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="/quadcopter-project/wp-content/themes/twentyeleven/style.css" />
+<link rel="pingback" href="/quadcopter-project/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="/quadcopter-project/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel='dns-prefetch' href='//s0.wp.com' />
+<link rel='dns-prefetch' href='//s.gravatar.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Feed" href="/quadcopter-project/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Comments Feed" href="/quadcopter-project/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Mechatronics Project Site &raquo; Mechanical Design Comments Feed" href="/quadcopter-project/project-1/mechanical-design/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/svg\/","svgExt":".svg","source":{"concatemoji":"\/quadcopter-project\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.8.2"}};
+			!function(a,b,c){function d(a){var b,c,d,e,f=String.fromCharCode;if(!k||!k.fillText)return!1;switch(k.clearRect(0,0,j.width,j.height),k.textBaseline="top",k.font="600 32px Arial",a){case"flag":return k.fillText(f(55356,56826,55356,56819),0,0),b=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,56826,8203,55356,56819),0,0),c=j.toDataURL(),b!==c&&(k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447),0,0),b=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447),0,0),c=j.toDataURL(),b!==c);case"emoji4":return k.fillText(f(55358,56794,8205,9794,65039),0,0),d=j.toDataURL(),k.clearRect(0,0,j.width,j.height),k.fillText(f(55358,56794,8203,9794,65039),0,0),e=j.toDataURL(),d!==e}return!1}function e(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var f,g,h,i,j=b.createElement("canvas"),k=j.getContext&&j.getContext("2d");for(i=Array("flag","emoji4"),c.supports={everything:!0,everythingExceptFlag:!0},h=0;h<i.length;h++)c.supports[i[h]]=d(i[h]),c.supports.everything=c.supports.everything&&c.supports[i[h]],"flag"!==i[h]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[i[h]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(g=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",g,!1),a.addEventListener("load",g,!1)):(a.attachEvent("onload",g),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),f=c.source||{},f.concatemoji?e(f.concatemoji):f.wpemoji&&f.twemoji&&(e(f.twemoji),e(f.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel='stylesheet' id='fancybox-css'  href='/quadcopter-project/wp-content/plugins/easy-fancybox/fancybox/jquery.fancybox-1.3.7.min.css?ver=1.5.7' type='text/css' media='screen' />
+<link rel='stylesheet' id='jetpack_css-css'  href='/quadcopter-project/wp-content/plugins/jetpack/css/jetpack.css?ver=3.9.7' type='text/css' media='all' />
+<!-- This site uses the Google Analytics by Yoast plugin v5.4.6 - Universal enabled - https://yoast.com/wordpress/plugins/google-analytics/ -->
+<script type="text/javascript">
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','//www.google-analytics.com/analytics.js','__gaTracker');
+
+	__gaTracker('create', 'UA-28621799-2', 'auto');
+	__gaTracker('set', 'forceSSL', true);
+	__gaTracker('require', 'displayfeatures');
+	__gaTracker('send','pageview');
+
+</script>
+<!-- / Google Analytics by Yoast -->
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<link rel='https://api.w.org/' href='/quadcopter-project/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="/quadcopter-project/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="/quadcopter-project/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.8.2" />
+<link rel="canonical" href="/quadcopter-project/project-1/mechanical-design/" />
+<link rel='shortlink' href='http://wp.me/P2a9yP-B' />
+<link rel="alternate" type="application/json+oembed" href="/quadcopter-project/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2Fproject-1%2Fmechanical-design%2F" />
+<link rel="alternate" type="text/xml+oembed" href="/quadcopter-project/wp-json/oembed/1.0/embed?url=http%3A%2F%2F%2Fproject-1%2Fmechanical-design%2F&#038;format=xml" />
+<link rel="stylesheet" type="text/css" href="/quadcopter-project/wp-content/plugins/wp-code-highlight/css/wp-code-highlight.css" media="screen" />
+
+<!-- Jetpack Open Graph Tags -->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Mechanical Design" />
+<meta property="og:url" content="/quadcopter-project/project-1/mechanical-design/" />
+<meta property="og:description" content="Objective The purpose of this project is to balance a ping pong ball with a produced air-stream similar to the demonstration shown with a hair-dryer. For the mechanical design, the objective is to …" />
+<meta property="article:published_time" content="2012-02-01T18:41:45+00:00" />
+<meta property="article:modified_time" content="2016-01-19T07:44:40+00:00" />
+<meta property="og:site_name" content="Mechatronics Project Site" />
+<meta property="og:image" content="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+
+<!-- Easy FancyBox 1.5.7 using FancyBox 1.3.7 - RavanH (http://status301.net/wordpress-plugins/easy-fancybox/) -->
+<script type="text/javascript">
+/* <![CDATA[ */
+var fb_timeout = null;
+var fb_opts = { 'overlayShow' : true, 'hideOnOverlayClick' : true, 'showCloseButton' : true, 'centerOnScroll' : true, 'enableEscapeButton' : true, 'autoScale' : true };
+var easy_fancybox_handler = function(){
+	/* IMG */
+	var fb_IMG_select = 'a[href*=".jpg"]:not(.nofancybox,.pin-it-button), area[href*=".jpg"]:not(.nofancybox), a[href*=".jpeg"]:not(.nofancybox,.pin-it-button), area[href*=".jpeg"]:not(.nofancybox), a[href*=".png"]:not(.nofancybox,.pin-it-button), area[href*=".png"]:not(.nofancybox)';
+	jQuery(fb_IMG_select).addClass('fancybox image');
+	var fb_IMG_sections = jQuery('div.gallery ');
+	fb_IMG_sections.each(function() { jQuery(this).find(fb_IMG_select).attr('rel', 'gallery-' + fb_IMG_sections.index(this)); });
+	jQuery('a.fancybox, area.fancybox, li.fancybox a:not(li.nofancybox a)').fancybox( jQuery.extend({}, fb_opts, { 'transitionIn' : 'elastic', 'easingIn' : 'easeOutBack', 'transitionOut' : 'elastic', 'easingOut' : 'easeInBack', 'opacity' : false, 'hideOnContentClick' : false, 'titleShow' : true, 'titlePosition' : 'over', 'titleFromAlt' : true, 'showNavArrows' : true, 'enableKeyboardNav' : true, 'cyclic' : false }) );
+	/* Auto-click */ 
+	jQuery('#fancybox-auto').trigger('click');
+}
+/* ]]> */
+</script>
+</head>
+
+<body class="page-template page-template-sidebar-page page-template-sidebar-page-php page page-id-37 page-child parent-pageid-12 single-author two-column right-sidebar">
+<div id="page" class="hfeed">
+	<header id="branding" role="banner">
+			<hgroup>
+				<h1 id="site-title"><span><a href="/quadcopter-project/" rel="home">Mechatronics Project Site</a></span></h1>
+				<h2 id="site-description">Group Project Site for SEng466 at the University of Victoria</h2>
+			</hgroup>
+
+						<a href="/quadcopter-project/">
+									<img src="/quadcopter-project/wp-content/uploads/2012/04/cropped-render-1.jpg" width="1000" height="288" alt="Mechatronics Project Site" />
+							</a>
+			
+								<form method="get" id="searchform" action="/quadcopter-project/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+			
+			<nav id="access" role="navigation">
+				<h3 class="assistive-text">Main menu</h3>
+								<div class="skip-link"><a class="assistive-text" href="#content">Skip to primary content</a></div>
+												<div class="menu"><ul>
+<li ><a href="/quadcopter-project/">Home</a></li><li class="page_item page-item-12 page_item_has_children current_page_ancestor current_page_parent"><a href="/quadcopter-project/project-1/">Project 1</a>
+<ul class='children'>
+	<li class="page_item page-item-14"><a href="/quadcopter-project/project-1/setting-up-the-arduino-eclipse-environment-on-mac-os-x-lion/">Arduino Eclipse Development Environment for Mac OS X</a></li>
+	<li class="page_item page-item-112"><a href="/quadcopter-project/project-1/component-based-design-and-process/">Component Oriented Design Process</a></li>
+	<li class="page_item page-item-113"><a href="/quadcopter-project/project-1/control-flow-in-the-hover-station/">Control flow in the Hover Station</a></li>
+	<li class="page_item page-item-91"><a href="/quadcopter-project/project-1/dc-motors/">DC Motors</a></li>
+	<li class="page_item page-item-137"><a href="/quadcopter-project/project-1/source-code/">Full Source Code</a></li>
+	<li class="page_item page-item-164"><a href="/quadcopter-project/project-1/logitech-game-pad/">Logitech Game Pad</a></li>
+	<li class="page_item page-item-37 current_page_item"><a href="/quadcopter-project/project-1/mechanical-design/">Mechanical Design</a></li>
+	<li class="page_item page-item-202"><a href="/quadcopter-project/project-1/project-video/">Project Video</a></li>
+	<li class="page_item page-item-83"><a href="/quadcopter-project/project-1/srf04-sonar/">SRF04 Sonar</a></li>
+	<li class="page_item page-item-78"><a href="/quadcopter-project/project-1/wireless-radio/">Wireless Radio</a></li>
+	<li class="page_item page-item-101"><a href="/quadcopter-project/project-1/working-with-the-brushless-dc-motor/">Working with the Brushless DC Motor</a></li>
+</ul>
+</li>
+<li class="page_item page-item-271 page_item_has_children"><a href="/quadcopter-project/project-2/">Project 2</a>
+<ul class='children'>
+	<li class="page_item page-item-301"><a href="/quadcopter-project/project-2/9-degrees-of-freedom-sensor/">9 Degrees of Freedom Sensor</a></li>
+	<li class="page_item page-item-275"><a href="/quadcopter-project/project-2/esc-calibration-programming/">ESC Calibration &#038; Programming</a></li>
+	<li class="page_item page-item-295 page_item_has_children"><a href="/quadcopter-project/project-2/mechanical-design/">Mechanical Design</a>
+	<ul class='children'>
+		<li class="page_item page-item-346"><a href="/quadcopter-project/project-2/mechanical-design/cad-model-and-simulations/">CAD Models and Simulations</a></li>
+		<li class="page_item page-item-357"><a href="/quadcopter-project/project-2/mechanical-design/manufacting-the-parts/">Manufacturing the Parts</a></li>
+		<li class="page_item page-item-361"><a href="/quadcopter-project/project-2/mechanical-design/assembly/">Assembly</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-506"><a href="/quadcopter-project/project-2/project-2-demonstration-video/">Project 2 Demonstration Video</a></li>
+	<li class="page_item page-item-499"><a href="/quadcopter-project/project-2/testing-hover-capability/">Testing Hover Capability</a></li>
+</ul>
+</li>
+<li class="page_item page-item-461 page_item_has_children"><a href="/quadcopter-project/project-3/">Project 3</a>
+<ul class='children'>
+	<li class="page_item page-item-539"><a href="/quadcopter-project/project-3/project-3-demonstration-videos/">Demonstration Videos</a></li>
+	<li class="page_item page-item-677"><a href="/quadcopter-project/project-3/motor-orientation/">Motor Orientations</a></li>
+	<li class="page_item page-item-572"><a href="/quadcopter-project/project-3/pid-tuning-flight-testing/">PID Tuning &#038; Flight Testing</a></li>
+	<li class="page_item page-item-569"><a href="/quadcopter-project/project-3/possible-improvements/">Possible Improvements</a></li>
+	<li class="page_item page-item-561 page_item_has_children"><a href="/quadcopter-project/project-3/quadcopter-software/">Quadcopter Software</a>
+	<ul class='children'>
+		<li class="page_item page-item-563"><a href="/quadcopter-project/project-3/quadcopter-software/motor-control/">Motor Speed Control Hook</a></li>
+		<li class="page_item page-item-582"><a href="/quadcopter-project/project-3/quadcopter-software/gamepad-control/">Remote Station &#038; Gamepad Control</a></li>
+		<li class="page_item page-item-698"><a href="/quadcopter-project/project-3/quadcopter-software/setup-video-demonstration/">Setup Video Demonstration</a></li>
+		<li class="page_item page-item-580"><a href="/quadcopter-project/project-3/quadcopter-software/wireless-radio/">Wireless Radio Hook</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-547"><a href="/quadcopter-project/project-3/troubleshooting/">Troubleshooting</a></li>
+	<li class="page_item page-item-379"><a href="/quadcopter-project/project-3/wiring-schematic/">Wiring Schematic</a></li>
+</ul>
+</li>
+</ul></div>
+			</nav><!-- #access -->
+	</header><!-- #branding -->
+
+
+	<div id="main">
+
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					
+<article id="post-37" class="post-37 page type-page status-publish hentry">
+	<header class="entry-header">
+		<h1 class="entry-title">Mechanical Design</h1>
+	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<h2>Objective</h2>
+<p>The purpose of this project is to balance a ping pong ball with a produced air-stream similar to the demonstration shown with a <a href="http://www.videojug.com/film/how-to-float-a-ping-pong-ball-in-the-air" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://www.videojug.com/film/how-to-float-a-ping-pong-ball-in-the-air', 'hair-dryer');" target="_blank">hair-dryer</a>. For the mechanical design, the objective is to create an apparatus that channels the airflow of a motor-driven fan with minimal loss in efficiency. The following is a documentation of the mechanical concepts and construction methods that lead to the finished apparatus. This project also serves as an introduction to the 3D printer and the various equipment and tools that are found in the SEng 466 lab in ECS 366.</p>
+<h2>CPU Fans: Early Trials</h2>
+<p>Initially, we wanted to use 12V &#8211; 0.25A CPU fans to balance the ping pong ball. This idea was quickly dismissed though, as the tests showed disappointing results; the fans were not able to provide the amount of airflow we required. We also experimented with stacking the fans and constructing funnels.  Unfortunately, none of these changes gave us a marked improvement.</p>
+<h3>Bernoulli&#8217;s Equations</h3>
+<p>In an attempt to predict the airflow before actual experimentation, we used <a href="http://en.wikipedia.org/wiki/Bernoulli's_principle" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://en.wikipedia.org/wiki/Bernoulli\'s_principle', 'Bernoulli&#8217;s Equation');">Bernoulli&#8217;s Equation</a>. From the equation, the pressure required to keep a ping pong ball in the air is simply:</p>
+<p style="text-align: center;"><img src="//s0.wp.com/latex.php?latex=+p%3D+%5Cfrac%7BF_%7Bp%7D%7D%7BA_%7Bs%7D%7D+%3D+%5Cfrac%7Bmg%7D%7B0.5+%5Cpi+D%5E%7B2%7D%7D+&#038;bg=ffffff&#038;fg=000&#038;s=0" alt=" p= &#92;frac{F_{p}}{A_{s}} = &#92;frac{mg}{0.5 &#92;pi D^{2}} " title=" p= &#92;frac{F_{p}}{A_{s}} = &#92;frac{mg}{0.5 &#92;pi D^{2}} " class="latex" /></p>
+<div id="attachment_47" style="width: 310px" class="wp-caption alignleft"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0409.jpg"><img class="size-medium wp-image-47" title="Plastic Funnel" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0409-300x225.jpg" alt="" width="300" height="225" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0409-300x225.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0409-1024x768.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0409-400x300.jpg 400w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0409.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /></a><p class="wp-caption-text">Funnel for the CPU fan designed with the 3D printer</p></div>
+<p>Using the characteristic curves of one of the <a href="/quadcopter-project/wp-content/uploads/2012/02/Fan_Spec.pdf" onclick="__gaTracker('send', 'event', 'download', '/quadcopter-project/wp-content/uploads/2012/02/Fan_Spec.pdf');">CPU Fan Specifications</a>, the output velocity of a given funnel was calculated to be around 2.1 m/s. Using simple kinematics, the maximum height that can be achieved with this velocity was found to be approximately 20 cm, with an equilibrium height of about 10 to 15 cm. In the experiment, the results were drastically lower than the expected values. This is because in the actual apparatus, a funnel was built to concentrate the airflow to a smaller area. When that happens, the back pressure inside of the funnel increases. The performance of an axial fan against back pressure is very poor, and with the addition of turbulent air flow causes the overall efficiency of the system to drop significantly.</p>
+<h3>Stacking Fans in series</h3>
+<div id="attachment_49" style="width: 310px" class="wp-caption alignright"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0408.jpg"><img class="size-medium wp-image-49" title="Fans in series" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0408-300x225.jpg" alt="" width="300" height="225" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0408-300x225.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0408-1024x768.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0408-400x300.jpg 400w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0408.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /></a><p class="wp-caption-text">Experimentation with fans connected in series</p></div>
+<p>Since one CPU fan could not provide the airflow required, one idea we had was to use multiple fans to force a larger airflow. According to the <a href="/quadcopter-project/wp-content/uploads/2012/02/fan_sourcebook.pdf" onclick="__gaTracker('send', 'event', 'download', '/quadcopter-project/wp-content/uploads/2012/02/fan_sourcebook.pdf');">fan system source-book</a>, stacking the fans in series doubles the pressure; as a result, it doubles the airflow output. However actual experimentation showed different results. The performance of the system fell short due to the angular component of airflow which is introduced by the rear of the fans. When the fans are attached in series, some areas of the system received better performance than the others, but overall the system only provided 10~20% better airflow and these values are not reliable.</p>
+<h3>Suggestions and recommendations</h3>
+<p>The thought of using CPU fans to balance a ping pong ball in mid air is a novel  idea but it is not very practical. The airflow provided by these CPU fans are just not sufficient for the project. Testing the CPU fans with Bernoulli&#8217;s equations showed inaccurate results. This is due to the turbulent airflow caused by the fan blades slicing chunks of air to produce airflow rather than using smooth a pressure differential. However, later in the project, new techniques were developed to improve the flow of air. With a more powerful CPU motor, and incorporating these new techniques, a CPU fan ping pong ball blower is possible.</p>
+<h2>Apparatus Design</h2>
+<h3>motor and fan</h3>
+<div id="attachment_67" style="width: 242px" class="wp-caption alignleft"><a href="/quadcopter-project/wp-content/uploads/2012/02/motor-and-fan.png"><img class="wp-image-67" title="motor and fan" src="/quadcopter-project/wp-content/uploads/2012/02/motor-and-fan-300x242.png" alt="" width="232" height="187" srcset="/quadcopter-project/wp-content/uploads/2012/02/motor-and-fan-300x242.png 300w, /quadcopter-project/wp-content/uploads/2012/02/motor-and-fan-371x300.png 371w, /quadcopter-project/wp-content/uploads/2012/02/motor-and-fan.png 651w" sizes="(max-width: 232px) 100vw, 232px" /></a><p class="wp-caption-text">Motor with fan blade assembly</p></div>
+<p>After ruling out the CPU fan as an option, we searched for an alternative. The new motor that was chosen for the project is the 1811-2000 micro brushless outrunner which is the exact same motor that was used in the previous year&#8217;s <a href="http://web.uvic.ca/~arasbm/quadcopter/www/" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://web.uvic.ca/~arasbm/quadcopter/www/', 'quadcopter');">quadcopter</a> project. Since Bernoulli&#8217;s equation was shown to be inaccurate and something that could not be relied upon in practice, we chose to base our assumptions on the brushless motors on the fact that was once able to lift a quadcopter device, so it could surely provide enough thrust for our needs. One of the problems we encountered with the motor was that it was spinning in the wrong direction. In the quadcopter website, the previous group had the motor running in different directions to control the movement of the craft. The solution was to switch two of the 3-phase wires so it would operate in the correct direction.</p>
+<h3>Motor Mount and Base</h3>
+<p>The mount and base for the motor is a fairly simple design; it uses two pieces of Styrofoam as the base and a machined piece of aluminum to mount the motor and fan in place. The top piece of Styrofoam (coloured pink) has a slightly larger diameter hole than the bottom piece. This creates a ridge that allows the funnel to be later mounted on. Holes were also cut on the top piece of Styrofoam coincident to the aluminum plate mount. This is to allow the aluminum plate to rest flush on the surface of the bottom piece and also to provide an exit for the motor wires. The motor is mounted in this direction because a clearance of 10 to 15% of the diameter of the blades is recommended (see this paper on <a href="/quadcopter-project/wp-content/uploads/2012/02/displayanyfile.pdf" onclick="__gaTracker('send', 'event', 'download', '/quadcopter-project/wp-content/uploads/2012/02/displayanyfile.pdf');">axial fan flow design</a>). To allow better inlet airflow, the bottom edge of the base is recommended to have a <a href="/quadcopter-project/wp-content/uploads/2012/02/flowfans.pdf" onclick="__gaTracker('send', 'event', 'download', '/quadcopter-project/wp-content/uploads/2012/02/flowfans.pdf');">bell inlet shape</a>. Having a smooth curvature for the air inlet can improve efficiency by up to 10 to 15%. We sculpted this shape on the Styrofoam with a low grit sandpaper.</p>
+<div id="attachment_204" style="width: 310px" class="wp-caption alignnone"><a href="/quadcopter-project/wp-content/uploads/2012/01/IMG_0476.jpg"><img class="size-medium wp-image-204" title="Styrofoam Base" src="/quadcopter-project/wp-content/uploads/2012/01/IMG_0476-300x192.jpg" alt="" width="300" height="192" srcset="/quadcopter-project/wp-content/uploads/2012/01/IMG_0476-300x192.jpg 300w, /quadcopter-project/wp-content/uploads/2012/01/IMG_0476-467x300.jpg 467w, /quadcopter-project/wp-content/uploads/2012/01/IMG_0476.jpg 600w" sizes="(max-width: 300px) 100vw, 300px" /></a><p class="wp-caption-text">Cutting the styrofoam base with a hot wire</p></div>
+<div id="attachment_65" style="width: 594px" class="wp-caption aligncenter"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_04161.jpg"><img class="size-large wp-image-65" title="Mount Base" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_04161-1024x409.jpg" alt="" width="584" height="233" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_04161-1024x409.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_04161-300x120.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_04161-500x200.jpg 500w" sizes="(max-width: 584px) 100vw, 584px" /></a><p class="wp-caption-text">Base Mount for the motor and the assembly</p></div>
+<h3>Funnel</h3>
+<p>The funnel was made using cheap poster paper that was purchased at a dollar store. We chose construction paper as it&#8217;s flexibility allows us to roll it into any kind of shape. According to the paper on axial fan flow design, the angle of incline of the funnel should be less than 15% in order to reduce the loss in airflow due to back pressure. It is also important to note that a larger reduction in diameter equates to a bigger loss regardless.</p>
+<div id="attachment_54" style="width: 285px" class="wp-caption alignleft"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0415.jpg"><img class="wp-image-54" title="Drawing Cone shape" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0415-300x225.jpg" alt="" width="275" height="206" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0415-300x225.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0415-1024x768.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0415-400x300.jpg 400w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0415.jpg 1600w" sizes="(max-width: 275px) 100vw, 275px" /></a><p class="wp-caption-text">Homemade compass to draw large arcs.</p></div>
+<p>The funnel was designed and modeled beforehand using the Solidworks CAD program. The &#8220;sheet metal&#8221; tool was used to flatten the 3D cone shape so that it can be printed on paper. The radius we needed to draw is quite large, so transferring the drawings on the the large sheet of construction paper required a very large compass. For this, we constructed a home-made one using two pencils and a piece of string. The string is measured to the correct radius before drawing the arc.</p>
+<div id="attachment_69" style="width: 225px" class="wp-caption alignright"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_04171.jpg"><img class="wp-image-69" title="Funnel and FIn" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_04171-300x199.jpg" alt="" width="215" height="143" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_04171-300x199.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_04171-1024x681.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_04171-450x300.jpg 450w" sizes="(max-width: 215px) 100vw, 215px" /></a><p class="wp-caption-text">Left: The completed Funnel shape. Right: The fins that are fitted inside.</p></div>
+<p>After the funnel was finished it was mounted to the base and tested. However, it still did not output the desired amount of airflow. The problem was that the air inside the cone was being recirculated. This caused turbulent flow which reduced the speed of the outlet air. We minimized this problem by inserting fins inside the tube, forcing the air to flow straighter and become more laminar.  Adding a long straight tube at the end of the funnel was also found to induce a more laminar flow of air. Adding the fins to the base also showed signs of improvement.</p>
+<h3>Sonar and Ruler mount</h3>
+<div id="attachment_70" style="width: 298px" class="wp-caption alignleft"><a href="/quadcopter-project/wp-content/uploads/2012/02/ruler-mount.png"><img class="wp-image-70" title="ruler mount" src="/quadcopter-project/wp-content/uploads/2012/02/ruler-mount-300x286.png" alt="" width="288" height="274" srcset="/quadcopter-project/wp-content/uploads/2012/02/ruler-mount-300x286.png 300w, /quadcopter-project/wp-content/uploads/2012/02/ruler-mount-314x300.png 314w, /quadcopter-project/wp-content/uploads/2012/02/ruler-mount.png 692w" sizes="(max-width: 288px) 100vw, 288px" /></a><p class="wp-caption-text">Ruler mount and sonar mount assembly</p></div>
+<p>The mount for the sonar sensor was designed in Solidworks, which was later imported to a .STL file to be read by the <a href="http://store.makerbot.com/3d-printers.html" onclick="__gaTracker('send', 'event', 'outbound-article', 'http://store.makerbot.com/3d-printers.html', 'Makerbot 3D printer');">Makerbot 3D printer</a>. The mount was made in two pieces: one piece was the sonar mount, and the other was the base which houses the pins used as a hinge. There is a small screw drilled on the bottom of the base plate which allows the angle of the sonar to be adjusted. Electrical tape is wrapped around the tube of the funnel to provide a frictional grip that further secures the mount in place. The ruler mount was also made with the 3D printer after modelling it using Solidworks. It mounts on the rim of the funnel and the half circular extrusion on the edge secures the ruler in place. The ruler also acts as a guide for the airflow; the vacuum caused by the airflow pulls the ball to a higher height; we discovered this accidentally when we first mounted the ruler to the device.</p>
+<h3>Safety</h3>
+<p>Many times during testing, random objects around the table were accidentally sucked into the apparatus by the inflow from the fan. To prevent this, a safety net was installed on the base to prevent potentially harmful particles from clogging the fan blade.</p>
+<div id="attachment_62" style="width: 504px" class="wp-caption aligncenter"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0425.jpg"><img class="wp-image-62" title="mesh guard" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0425-1024x768.jpg" alt="" width="494" height="371" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0425-1024x768.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0425-300x225.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0425-400x300.jpg 400w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0425.jpg 1600w" sizes="(max-width: 494px) 100vw, 494px" /></a><p class="wp-caption-text">Mesh guard to prevent harmful particles from entering in.</p></div>
+<h2>Complete Apparatus Assembly</h2>
+<p>The final assembly of the apparatus is very close to the proposed design. Several performance tweaks, such as the internal fins, were not expected but overall the apparatus designed in Solidworks fit closely to the final product.</p>
+<div id="attachment_71" style="width: 594px" class="wp-caption aligncenter"><a href="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427.jpg"><img class="size-large wp-image-71" title="Assembly" src="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg" alt="" width="584" height="431" srcset="/quadcopter-project/wp-content/uploads/2012/02/IMG_0427-1024x756.jpg 1024w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0427-300x221.jpg 300w, /quadcopter-project/wp-content/uploads/2012/02/IMG_0427-405x300.jpg 405w" sizes="(max-width: 584px) 100vw, 584px" /></a><p class="wp-caption-text">Complete assembly of the entire apparatus</p></div>
+<h2>Final Thoughts</h2>
+<p>Overall the mechanical design objectives were achieved; the apparatus is stable and can channel airflow nicely with minimum loss in efficiency. The one drawback of this design is that the motor that was chosen produced too much noise at low speeds. The noise is so irritating that you want to keep the motor running at high speeds all the time. This noise can be reduced in future projects by choosing a lower noise motor, or by running the current motor at full speed and adjusting airflow by moving a shutter with a servo motor.</p>
+			</div><!-- .entry-content -->
+	<footer class="entry-meta">
+			</footer><!-- .entry-meta -->
+</article><!-- #post-37 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			2 thoughts on &ldquo;<span>Mechanical Design</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-1379">
+		<article id="comment-1379" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=68&#038;d=mm&#038;r=g' srcset='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=136&amp;d=mm&amp;r=g 2x' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">mahendra</span> on <a href="/quadcopter-project/project-1/mechanical-design/#comment-1379"><time datetime="2012-06-19T02:44:32+00:00">June 19, 2012 at 2:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>good</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li><!-- #comment-## -->
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-25364">
+		<article id="comment-25364" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=68&#038;d=mm&#038;r=g' srcset='https://www.gravatar.com/avatar/00000000000000000000000000000000?s=136&amp;d=mm&amp;r=g 2x' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">soorajbhan</span> on <a href="/quadcopter-project/project-1/mechanical-design/#comment-25364"><time datetime="2013-07-08T20:46:44+00:00">July 8, 2013 at 8:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>sir, i am final year student and i want to make some different. please give me some ideas. thanks.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li><!-- #comment-## -->
+		</ol>
+
+		
+				<p class="nocomments">Comments are closed.</p>
+		
+	
+	
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="nav_menu-5" class="widget widget_nav_menu"><h3 class="widget-title">Project 3 &#8211; Copter Software &#038; Testing</h3><div class="menu-project-3-container"><ul id="menu-project-3" class="menu"><li id="menu-item-464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-464"><a href="/quadcopter-project/project-3/">Introduction &#038; Overview</a></li>
+<li id="menu-item-686" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-686"><a href="/quadcopter-project/project-3/motor-orientation/">Motor Orientations</a></li>
+<li id="menu-item-576" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-576"><a href="/quadcopter-project/project-3/quadcopter-software/">Quadcopter Software</a>
+<ul  class="sub-menu">
+	<li id="menu-item-577" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-577"><a href="/quadcopter-project/project-3/quadcopter-software/motor-control/">Motor Speed Control Hook</a></li>
+	<li id="menu-item-634" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-634"><a href="/quadcopter-project/project-3/quadcopter-software/wireless-radio/">Wireless Radio Hook</a></li>
+	<li id="menu-item-669" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-669"><a href="/quadcopter-project/project-3/quadcopter-software/gamepad-control/">Remote Station &#038; Gamepad Control</a></li>
+	<li id="menu-item-701" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-701"><a href="/quadcopter-project/project-3/quadcopter-software/setup-video-demonstration/">Software Setup Videos</a></li>
+	<li id="menu-item-556" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-556"><a href="https://github.com/2012SEng466/copter" onclick="__gaTracker('send', 'event', 'outbound-widget', 'https://github.com/2012SEng466/copter', 'Copter Source Code');">Copter Source Code</a></li>
+</ul>
+</li>
+<li id="menu-item-574" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-574"><a href="/quadcopter-project/project-3/pid-tuning-flight-testing/">PID Tuning &#038; Flight Testing</a></li>
+<li id="menu-item-555" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-555"><a href="/quadcopter-project/project-3/troubleshooting/">Troubleshooting</a></li>
+<li id="menu-item-512" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-512"><a href="/quadcopter-project/project-3/wiring-schematic/">Wiring Schematic</a></li>
+<li id="menu-item-575" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-575"><a href="/quadcopter-project/project-3/possible-improvements/">Possible Improvements</a></li>
+<li id="menu-item-554" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-554"><a href="/quadcopter-project/project-3/project-3-demonstration-videos/">Flight Videos</a></li>
+</ul></div></aside><aside id="nav_menu-4" class="widget widget_nav_menu"><h3 class="widget-title">Project 2 &#8211; Copter Mechanics &#038; Electronics</h3><div class="menu-project-2-container"><ul id="menu-project-2" class="menu"><li id="menu-item-289" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-289"><a href="/quadcopter-project/project-2/">Introduction &#038; Overview</a></li>
+<li id="menu-item-290" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-290"><a href="/quadcopter-project/project-2/esc-calibration-programming/">ESC Calibration &#038; Programming</a></li>
+<li id="menu-item-511" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511"><a href="/quadcopter-project/project-2/9-degrees-of-freedom-sensor/">9 Degrees of Freedom Sensor</a></li>
+<li id="menu-item-367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-367"><a href="/quadcopter-project/project-2/mechanical-design/">Mechanical Design</a>
+<ul  class="sub-menu">
+	<li id="menu-item-370" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-370"><a href="/quadcopter-project/project-2/mechanical-design/cad-model-and-simulations/">CAD Models and Simulations</a></li>
+	<li id="menu-item-369" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-369"><a href="/quadcopter-project/project-2/mechanical-design/manufacting-the-parts/">Manufacturing the Parts</a></li>
+	<li id="menu-item-368" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-368"><a href="/quadcopter-project/project-2/mechanical-design/assembly/">Assembly</a></li>
+</ul>
+</li>
+<li id="menu-item-510" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-510"><a href="/quadcopter-project/project-2/testing-hover-capability/">Testing Hover Capability</a></li>
+<li id="menu-item-509" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-509"><a href="/quadcopter-project/project-2/project-2-demonstration-video/">Project 2 Demonstration Video</a></li>
+</ul></div></aside><aside id="nav_menu-3" class="widget widget_nav_menu"><h3 class="widget-title">Project 1</h3><div class="menu-project-1-container"><ul id="menu-project-1" class="menu"><li id="menu-item-238" class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-page-parent menu-item-238"><a href="/quadcopter-project/project-1/">Introduction &#038; Overview</a></li>
+<li id="menu-item-237" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-237"><a href="/quadcopter-project/project-1/setting-up-the-arduino-eclipse-environment-on-mac-os-x-lion/">Development Environment</a></li>
+<li id="menu-item-228" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-228"><a href="/quadcopter-project/project-1/component-based-design-and-process/">Component Oriented Design Process</a></li>
+<li id="menu-item-236" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-37 current_page_item menu-item-236"><a href="/quadcopter-project/project-1/mechanical-design/">Mechanical Design</a></li>
+<li id="menu-item-230" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-230"><a href="/quadcopter-project/project-1/dc-motors/">DC Motors</a>
+<ul  class="sub-menu">
+	<li id="menu-item-232" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-232"><a href="/quadcopter-project/project-1/working-with-the-brushless-dc-motor/">Programming the Motor</a></li>
+</ul>
+</li>
+<li id="menu-item-231" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-231"><a href="/quadcopter-project/project-1/srf04-sonar/">SRF04 Sonar</a></li>
+<li id="menu-item-229" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-229"><a href="/quadcopter-project/project-1/control-flow-in-the-hover-station/">Hover Station Control Flow</a></li>
+<li id="menu-item-233" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-233"><a href="/quadcopter-project/project-1/wireless-radio/">Wireless Radios</a></li>
+<li id="menu-item-234" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-234"><a href="/quadcopter-project/project-1/logitech-game-pad/">Logitech Game Pad</a></li>
+<li id="menu-item-235" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-235"><a href="/quadcopter-project/project-1/source-code/">Full Source Code</a></li>
+<li id="menu-item-242" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-242"><a href="/quadcopter-project/project-1/project-video/">Project Video</a></li>
+</ul></div></aside>		</div><!-- #secondary .widget-area -->
+	<!--WP Code Highlight_start-->
+	<script type="text/javascript">
+		window.onload = function(){prettyPrint();};
+	</script>
+	<script type="text/javascript" src="/quadcopter-project/wp-content/plugins/wp-code-highlight/js/wp-code-highlight.js"></script>
+	<!--WP Code Highlight_end-->
+
+	</div><!-- #main -->
+
+	<footer id="colophon" role="contentinfo">
+
+			
+
+			<div id="site-generator">
+								<a href="https://wordpress.org/" title="Semantic Personal Publishing Platform">Proudly powered by WordPress</a>
+			</div>
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+	<div style="display:none">
+	<div class="grofile-hash-map-da9a6cc08a1e5500226ad1cd2740b41d">
+	</div>
+	<div class="grofile-hash-map-93fcea0f07b6ce0a3201d96da4d1678a">
+	</div>
+	</div>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/comment-reply.min.js?ver=4.8.2'></script>
+<script type='text/javascript' src='http://s0.wp.com/wp-content/js/devicepx-jetpack.js?ver=201739'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WPGroHo = {"my_hash":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/jetpack/modules/wpgroho.js?ver=4.8.2'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-includes/js/wp-embed.min.js?ver=4.8.2'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/fancybox/jquery.fancybox-1.3.7.min.js?ver=1.5.7'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/jquery.easing.pack.js?ver=1.3'></script>
+<script type='text/javascript' src='/quadcopter-project/wp-content/plugins/easy-fancybox/jquery.mousewheel.min.js?ver=3.1.12'></script>
+<script type='text/javascript' src='http://stats.wp.com/e-201739.js' async defer></script>
+<script type='text/javascript'>
+	_stq = window._stq || [];
+	_stq.push([ 'view', {v:'ext',j:'1:3.9.7',blog:'31972707',post:'37',tz:'-7',srv:'robots.dacloughb.com'} ]);
+	_stq.push([ 'clickTrackerInit', '31972707', '37' ]);
+</script>
+
+<script type="text/javascript">
+jQuery(document).on('ready post-load', easy_fancybox_handler );
+</script>
+
+</body>
+</html>

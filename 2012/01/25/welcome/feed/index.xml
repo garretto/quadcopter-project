@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	>
+<channel>
+	<title>Comments on: Welcome to our SEng466 project site</title>
+	<atom:link href="/quadcopter-project/2012/01/25/welcome/feed/" rel="self" type="application/rss+xml" />
+	<link>/quadcopter-project/2012/01/25/welcome/</link>
+	<description>Group Project Site for SEng466 at the University of Victoria</description>
+	<lastBuildDate>Mon, 08 Aug 2016 07:15:59 +0000</lastBuildDate>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=4.8.2</generator>
+	<item>
+		<title>By: MK89</title>
+		<link>/quadcopter-project/2012/01/25/welcome/#comment-42332</link>
+		<dc:creator><![CDATA[MK89]]></dc:creator>
+		<pubDate>Wed, 12 Feb 2014 17:07:11 +0000</pubDate>
+		<guid isPermaLink="false">/quadcopter-project/?p=10#comment-42332</guid>
+		<description><![CDATA[hi there first i wanna to thank you on this great work ,second i started to build a quadcopter and i wanna to communicate with it with serial as a start i tried to modify the code but i always stuck any help i will appreciate it 
+
+best regard]]></description>
+		<content:encoded><![CDATA[<p>hi there first i wanna to thank you on this great work ,second i started to build a quadcopter and i wanna to communicate with it with serial as a start i tried to modify the code but i always stuck any help i will appreciate it </p>
+<p>best regard</p>
+]]></content:encoded>
+	</item>
+</channel>
+</rss>
